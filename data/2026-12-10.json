@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-10",
+  "weekday": "周四",
+  "title": "2026年12月10日（周四）",
+  "subjects": {
+    "chinese": {
+      "id": "chinese",
+      "name": "语文",
+      "status": "ready",
+      "sourceNote": "内容根据当天老师通知原图整理，可点开原图核对。",
+      "sections": [
+        {
+          "id": "today",
+          "title": "今日学习内容",
+          "type": "numbered",
+          "items": [
+            "学习《敕勒歌》"
+          ]
+        },
+        {
+          "id": "tasks",
+          "title": "今日任务",
+          "type": "checklist",
+          "hint": "点一下即可勾选。勾选结果保存在这台手机或电脑上，方便孩子和看护人对照完成。",
+          "items": [
+            {
+              "id": "tasks-1",
+              "text": "《江雪》《敕勒歌》抄2默1，注意：“蓑”“寒”“敕勒”“茫”5字可用拼音。（请将活页作文纸对折，上半部分进行抄写，下半部分默写，默写后要对照书本进行批改订正，针对错误加强记忆）"
+            },
+            {
+              "id": "tasks-2",
+              "text": "完成校本《古诗二首》"
+            },
+            {
+              "id": "tasks-3",
+              "text": "预习19课《雪孩子》"
+            },
+            {
+              "id": "tasks-4",
+              "text": "复习第五单元，明天进行闯关"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/2026-12-10/chinese-notice.png",
+          "alt": "2026年12月10日语文作业老师通知原图",
+          "caption": "查看原图"
+        }
+      ]
+    },
+    "math": {
+      "id": "math",
+      "name": "数学",
+      "status": "empty",
+      "emptyTitle": "今日暂未录入数学作业",
+      "emptyText": "这一天还没有收到或整理数学通知。有新内容后，会按同样的方式补在这里。"
+    },
+    "english": {
+      "id": "english",
+      "name": "英语",
+      "status": "empty",
+      "emptyTitle": "今日暂未录入英语作业",
+      "emptyText": "这一天还没有收到或整理英语通知。有新内容后，会按同样的方式补在这里。"
+    }
+  }
+}
