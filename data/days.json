@@ -28,6 +28,18 @@
         "math": "demo",
         "english": "demo"
       }
+    },
+    {
+      "date": "2026-12-10",
+      "weekday": "周四",
+      "title": "2026年12月10日（周四）",
+      "file": "data/2026-12-10.json",
+      "summary": "英语：Unit 6 Happy holiday! 第1课时，单词、句子与学习任务",
+      "subjects": {
+        "chinese": "empty",
+        "math": "empty",
+        "english": "ready"
+      }
     }
   ]
 }

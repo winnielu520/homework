@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-10",
+  "weekday": "周四",
+  "title": "2026年12月10日（周四）",
+  "subjects": {
+    "chinese": {
+      "id": "chinese",
+      "name": "语文",
+      "status": "empty",
+      "emptyTitle": "今日暂未录入语文作业",
+      "emptyText": "这一天还没有收到或整理语文通知。有新内容后，会按同样的方式补在这里。"
+    },
+    "math": {
+      "id": "math",
+      "name": "数学",
+      "status": "empty",
+      "emptyTitle": "今日暂未录入数学作业",
+      "emptyText": "这一天还没有收到或整理数学通知。有新内容后，会按同样的方式补在这里。"
+    },
+    "english": {
+      "id": "english",
+      "name": "英语",
+      "status": "ready",
+      "sourceNote": "内容根据英语大班老师通知原图整理，可点开原图核对。",
+      "sections": [
+        {
+          "id": "learning",
+          "title": "学习内容",
+          "type": "paragraph",
+          "text": "【英语大班】Unit 6 Happy holiday! 快乐的假期！ / 第1课时；课本P33-35"
+        },
+        {
+          "id": "words",
+          "title": "一、单词、短语",
+          "type": "numbered",
+          "items": [
+            "jiaozi / dumpling 饺子　【拓展】zongzi 粽子",
+            "paper-cut 剪纸　【拓展】Chinese knot 中国结",
+            "春节：（1）the Spring Festival　（2）the Chinese New Year",
+            "welcome 欢迎",
+            "yummy 美味的；好吃的",
+            "lucky 幸运的　【拓展】a lucky jiaozi 一个幸运的饺子 / a lucky leaf 一片幸运的叶子",
+            "【短语】sit down 坐下 / stand up 起立；put on 穿上 / put up 贴上"
+          ]
+        },
+        {
+          "id": "sentences",
+          "title": "二、句子",
+          "type": "numbered",
+          "items": [
+            "Happy Chinese New Year! 新年快乐！",
+            "Let's … 让我们……　（1）Let's make paper-cuts！让我们一起剪纸吧！　（2）Let's make jiaozi. 让我们包饺子。　（3）Let's eat jiaozi. 让我们吃饺子。　（4）Let's put on red coats. 让我们穿上红外套。　（5）Let's put up the paper-cuts！让我们贴上剪纸吧！",
+            "I like… 我喜欢……　（1）I like jiaozi. 我喜欢饺子。 / （2）I like paper-cuts. 我喜欢剪纸。"
+          ]
+        },
+        {
+          "id": "song",
+          "title": "三、A song: P33",
+          "type": "paragraph",
+          "text": "A song: P33"
+        },
+        {
+          "id": "workbook",
+          "title": "四、校本：P23 听力部分",
+          "type": "paragraph",
+          "text": "校本：P23 听力部分"
+        },
+        {
+          "id": "tasks",
+          "title": "学习任务",
+          "type": "checklist",
+          "hint": "点一下即可勾选。勾选结果保存在这台手机或电脑上，方便孩子和看护人对照完成。",
+          "items": [
+            {
+              "id": "song-p33",
+              "text": "跟唱歌曲（课本P33）"
+            },
+            {
+              "id": "read-p34",
+              "text": "跟读课文（课本P34）"
+            },
+            {
+              "id": "workbook-p23",
+              "text": "完成校本：P23 的【课后聊天室】"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/2026-12-10/english-notice.png",
+          "alt": "2026年12月10日英语大班学习重点原图",
+          "caption": "查看原图"
+        }
+      ]
+    }
+  }
+}
