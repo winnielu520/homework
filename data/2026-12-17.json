@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-17",
   "weekday": "周四",
-  "title": "2026年12月10日（周四）",
+  "title": "2026年12月17日（周四）",
   "subjects": {
     "chinese": {
       "id": "chinese",
@@ -84,12 +84,50 @@
               "text": "完成校本：P23 的【课后聊天室】"
             }
           ]
+        },
+        {
+          "id": "audio",
+          "title": "听力音频",
+          "type": "audio",
+          "items": [
+            {
+              "id": "p23-listening",
+              "title": "校本P23听力训练营",
+              "description": "来自英语压缩包「U6 第1课时」。可直接在页面里播放。",
+              "src": "assets/2026-12-17/workbook-p23-listening.mp3"
+            },
+            {
+              "id": "p23-replay-p34",
+              "title": "校本P23回放小剧场、课本P34课文",
+              "description": "来自英语压缩包「U6 第1课时」。可直接在页面里播放。",
+              "src": "assets/2026-12-17/workbook-p23-replay-and-p34-text.mp3"
+            }
+          ]
+        },
+        {
+          "id": "video",
+          "title": "课文视频",
+          "type": "video",
+          "items": [
+            {
+              "id": "p33-sing",
+              "title": "课本P33 Let's sing!",
+              "description": "来自英语压缩包「U6 第1课时」。视频会在页面里直接播放。",
+              "src": "assets/2026-12-17/textbook-p33-lets-sing.mp4"
+            },
+            {
+              "id": "p34-read",
+              "title": "课本P34 Let's read!",
+              "description": "来自英语压缩包「U6 第1课时」。视频会在页面里直接播放。",
+              "src": "assets/2026-12-17/textbook-p34-lets-read.mp4"
+            }
+          ]
         }
       ],
       "images": [
         {
-          "src": "assets/2026-12-10/english-notice.png",
-          "alt": "2026年12月10日英语大班学习重点原图",
+          "src": "assets/2026-12-17/english-notice.png",
+          "alt": "2026年12月17日英语大班学习重点原图",
           "caption": "查看原图"
         }
       ]
