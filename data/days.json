@@ -32,10 +32,10 @@
       "weekday": "周四",
       "title": "2026年12月17日（周四）",
       "file": "data/2026-12-17.json",
-      "summary": "语文：园地七第一课时，写字练习、默写《夜宿山寺》、过关第七单元词语。英语：Unit 6 Happy holiday! 第1课时，单词、句子、学习任务，以及听力音频和课文视频",
+      "summary": "语文：园地七第一课时，写字练习、默写《夜宿山寺》、过关第七单元词语。英语：Unit 6 Happy holiday! 第1课时，单词、句子、学习任务，以及听力音频和课文视频。数学：完成校本 P46、订正课本至 P82、完成计算一面",
       "subjects": {
         "chinese": "ready",
-        "math": "empty",
+        "math": "ready",
         "english": "ready"
       }
     },
@@ -44,10 +44,10 @@
       "weekday": "周三",
       "title": "2026年12月16日（周三）",
       "file": "data/2026-12-16.json",
-      "summary": "语文：《雪孩子》第二课时、《雾在哪里》第一课时，讲评周练13和看图写话",
+      "summary": "语文：《雪孩子》第二课时、《雾在哪里》第一课时，讲评周练13和看图写话。数学：完成校本 P45、带数学时间小书、订正思维训练题、完成计算一面",
       "subjects": {
         "chinese": "ready",
-        "math": "empty",
+        "math": "ready",
         "english": "empty"
       }
     },
@@ -56,10 +56,10 @@
       "weekday": "周二",
       "title": "2026年12月15日（周二）",
       "file": "data/2026-12-15.json",
-      "summary": "语文：《雪孩子》第一课时，20课生字书写，过关《古诗二首》，预习语文园地七",
+      "summary": "语文：《雪孩子》第一课时，20课生字书写，过关《古诗二首》，预习语文园地七。数学：完成校本 P44、订正校本、完成计算一面",
       "subjects": {
         "chinese": "ready",
-        "math": "empty",
+        "math": "ready",
         "english": "empty"
       }
     },
@@ -68,10 +68,10 @@
       "weekday": "周一",
       "title": "2026年12月14日（周一）",
       "file": "data/2026-12-14.json",
-      "summary": "英语：讲评闯关2练习，预习U6（课本P33-34）",
+      "summary": "英语：讲评闯关2练习，预习U6（课本P33-34）。数学：完成校本 P43、订正、完成计算一面",
       "subjects": {
         "chinese": "empty",
-        "math": "empty",
+        "math": "ready",
         "english": "ready"
       }
     },
@@ -80,10 +80,10 @@
       "weekday": "周五",
       "title": "2026年12月11日（周五）",
       "file": "data/2026-12-11.json",
-      "summary": "语文：第六单元闯关，周末周练、看图写话，预习19课《雾在哪里》",
+      "summary": "语文：第六单元闯关，周末周练、看图写话，预习19课《雾在哪里》。数学：完成周练、思维题、练习计算、复习错题",
       "subjects": {
         "chinese": "ready",
-        "math": "empty",
+        "math": "ready",
         "english": "empty"
       },
       "badge": "周末作业"
@@ -93,10 +93,10 @@
       "weekday": "周四",
       "title": "2026年12月10日（周四）",
       "file": "data/2026-12-10.json",
-      "summary": "语文：学习《敕勒歌》，抄写默写《江雪》《敕勒歌》，完成校本《古诗二首》，预习《雪孩子》",
+      "summary": "语文：学习《敕勒歌》，抄写默写《江雪》《敕勒歌》，完成校本《古诗二首》，预习《雪孩子》。数学：完成校本 P42、完成计算一面",
       "subjects": {
         "chinese": "ready",
-        "math": "empty",
+        "math": "ready",
         "english": "empty"
       }
     },
@@ -105,10 +105,10 @@
       "weekday": "周三",
       "title": "2026年12月9日（周三）",
       "file": "data/2026-12-09.json",
-      "summary": "语文：古诗《江雪》、讲评第五单元闯关、周练12和写话《我最喜爱的玩具》",
+      "summary": "语文：古诗《江雪》、讲评第五单元闯关、周练12和写话《我最喜爱的玩具》。数学：完成校本 P41、订正第四单元闯关游戏并签名、完成计算一面",
       "subjects": {
         "chinese": "ready",
-        "math": "empty",
+        "math": "ready",
         "english": "empty"
       }
     },
@@ -117,10 +117,34 @@
       "weekday": "周二",
       "title": "2026年12月8日（周二）",
       "file": "data/2026-12-08.json",
-      "summary": "语文：16课《难忘的泼水节》、讲评留言条、周练11和写话，以及校本、过关词语和复习第六单元",
+      "summary": "语文：16课《难忘的泼水节》、讲评留言条、周练11和写话，以及校本、过关词语和复习第六单元。数学：完成校本 P40、订正课本、完成计算一面",
       "subjects": {
         "chinese": "ready",
-        "math": "empty",
+        "math": "ready",
+        "english": "empty"
+      }
+    },
+    {
+      "date": "2026-12-07",
+      "weekday": "周一",
+      "title": "2026年12月7日（周一）",
+      "file": "data/2026-12-07.json",
+      "summary": "数学：预习课本 P73、74，订正第 14 周思维训练题和周练，完成计算一面",
+      "subjects": {
+        "chinese": "empty",
+        "math": "ready",
+        "english": "empty"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "weekday": "周五",
+      "title": "2026年12月4日（周五）",
+      "file": "data/2026-12-04.json",
+      "summary": "数学：完成第 14 周周练和思维训练题，写计算",
+      "subjects": {
+        "chinese": "empty",
+        "math": "ready",
         "english": "empty"
       }
     },

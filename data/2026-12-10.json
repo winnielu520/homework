@@ -53,9 +53,26 @@
     "math": {
       "id": "math",
       "name": "数学",
-      "status": "empty",
-      "emptyTitle": "今日暂未录入数学作业",
-      "emptyText": "这一天还没有收到或整理数学通知。有新内容后，会按同样的方式补在这里。"
+      "status": "ready",
+      "sourceNote": "内容根据数学老师布置的任务整理。",
+      "sections": [
+        {
+          "id": "math-tasks",
+          "title": "数学任务",
+          "type": "checklist",
+          "hint": "点一下即可勾选。勾选结果保存在这台手机或电脑上，方便孩子和看护人对照完成。",
+          "items": [
+            {
+              "id": "math-1",
+              "text": "完成校本 P42"
+            },
+            {
+              "id": "math-2",
+              "text": "完成计算一面"
+            }
+          ]
+        }
+      ]
     },
     "english": {
       "id": "english",
