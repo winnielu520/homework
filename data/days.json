@@ -149,6 +149,18 @@
       }
     },
     {
+      "date": "2026-12-03",
+      "weekday": "周四",
+      "title": "2026年12月3日（周四）",
+      "file": "data/2026-12-03.json",
+      "summary": "英语：学唱并跟唱《Freeze Dance Song》，复习U5，参加小组排练，复习U3、4。",
+      "subjects": {
+        "chinese": "empty",
+        "math": "empty",
+        "english": "ready"
+      }
+    },
+    {
       "date": "english-materials",
       "title": "英语资料（未分日期）",
       "file": "data/english-materials.json",
