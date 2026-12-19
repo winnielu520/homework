@@ -1,0 +1,135 @@
+{
+  "date": "english-materials",
+  "title": "英语资料（未分日期）",
+  "undated": true,
+  "subjects": {
+    "chinese": {
+      "id": "chinese",
+      "name": "语文",
+      "status": "empty",
+      "emptyTitle": "这里没有语文作业",
+      "emptyText": "这份资料只整理英语音视频。"
+    },
+    "math": {
+      "id": "math",
+      "name": "数学",
+      "status": "empty",
+      "emptyTitle": "这里没有数学作业",
+      "emptyText": "这份资料只整理英语音视频。"
+    },
+    "english": {
+      "id": "english",
+      "name": "英语",
+      "status": "ready",
+      "sourceNote": "这些英语压缩包没有对应到具体日期，所以归在英语资料里，不挂到某一天。音频和视频都可以直接在页面里播放。",
+      "sections": [
+        {
+          "id": "u4-audio",
+          "title": "U4校本听力",
+          "type": "audio",
+          "items": [
+            {
+              "id": "u4-p15",
+              "title": "二上校本P15",
+              "description": "来自压缩包「U4校本听力」。",
+              "src": "assets/english-materials/u4-workbook-p15.mp3"
+            },
+            {
+              "id": "u4-p16",
+              "title": "二上校本P16",
+              "description": "来自压缩包「U4校本听力」。",
+              "src": "assets/english-materials/u4-workbook-p16.mp3"
+            },
+            {
+              "id": "u4-p17",
+              "title": "二上校本P17",
+              "description": "来自压缩包「U4校本听力」。",
+              "src": "assets/english-materials/u4-workbook-p17.mp3"
+            }
+          ]
+        },
+        {
+          "id": "u4-video",
+          "title": "U4课本音视频",
+          "type": "video",
+          "items": [
+            {
+              "id": "u4-explore",
+              "title": "Unit 4 Let's explore!",
+              "description": "来自压缩包「U4课本音视频」。",
+              "src": "assets/english-materials/u4-lets-explore.mp4"
+            },
+            {
+              "id": "u4-read",
+              "title": "Unit 4 Let's read!",
+              "description": "来自压缩包「U4课本音视频」。",
+              "src": "assets/english-materials/u4-lets-read.mp4"
+            },
+            {
+              "id": "u4-sing",
+              "title": "Unit 4 Let's sing!",
+              "description": "来自压缩包「U4课本音视频」。",
+              "src": "assets/english-materials/u4-lets-sing.mp4"
+            }
+          ]
+        },
+        {
+          "id": "u5-audio",
+          "title": "U5校本",
+          "type": "audio",
+          "items": [
+            {
+              "id": "u5-p19",
+              "title": "P19听力训练营",
+              "description": "来自压缩包「U5校本」。",
+              "src": "assets/english-materials/u5-workbook-p19.mp3"
+            },
+            {
+              "id": "u5-p20",
+              "title": "P20听力训练营",
+              "description": "来自压缩包「U5校本」。",
+              "src": "assets/english-materials/u5-workbook-p20.mp3"
+            },
+            {
+              "id": "u5-p21",
+              "title": "P21听力训练营",
+              "description": "来自压缩包「U5校本」。",
+              "src": "assets/english-materials/u5-workbook-p21.mp3"
+            }
+          ]
+        },
+        {
+          "id": "u5-video",
+          "title": "U5课本音视频",
+          "type": "video",
+          "items": [
+            {
+              "id": "u5-v6",
+              "title": "video(6)",
+              "description": "来自压缩包「U5课本音视频」。原文件名是 video(6).mp4。",
+              "src": "assets/english-materials/u5-video-6.mp4"
+            },
+            {
+              "id": "u5-v7",
+              "title": "video(7)",
+              "description": "来自压缩包「U5课本音视频」。原文件名是 video(7).mp4。",
+              "src": "assets/english-materials/u5-video-7.mp4"
+            },
+            {
+              "id": "u5-v8",
+              "title": "video(8)",
+              "description": "来自压缩包「U5课本音视频」。原文件名是 video(8).mp4。",
+              "src": "assets/english-materials/u5-video-8.mp4"
+            },
+            {
+              "id": "u5-v9",
+              "title": "video(9)",
+              "description": "来自压缩包「U5课本音视频」。原文件名是 video(9).mp4。",
+              "src": "assets/english-materials/u5-video-9.mp4"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
