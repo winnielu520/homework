@@ -38,6 +38,18 @@
         "math": "empty",
         "english": "ready"
       }
+    },
+    {
+      "date": "2026-12-14",
+      "weekday": "周一",
+      "title": "2026年12月14日（周一）",
+      "file": "data/2026-12-14.json",
+      "summary": "英语：讲评闯关2练习，预习U6（课本P33-34）",
+      "subjects": {
+        "chinese": "empty",
+        "math": "empty",
+        "english": "ready"
+      }
     }
   ]
 }

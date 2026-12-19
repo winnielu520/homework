@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-14",
+  "weekday": "周一",
+  "title": "2026年12月14日（周一）",
+  "subjects": {
+    "chinese": {
+      "id": "chinese",
+      "name": "语文",
+      "status": "empty",
+      "emptyTitle": "今日暂未录入语文作业",
+      "emptyText": "这一天还没有收到或整理语文通知。有新内容后，会按同样的方式补在这里。"
+    },
+    "math": {
+      "id": "math",
+      "name": "数学",
+      "status": "empty",
+      "emptyTitle": "今日暂未录入数学作业",
+      "emptyText": "这一天还没有收到或整理数学通知。有新内容后，会按同样的方式补在这里。"
+    },
+    "english": {
+      "id": "english",
+      "name": "英语",
+      "status": "ready",
+      "sourceNote": "内容根据当天英语大班老师通知整理。",
+      "sections": [
+        {
+          "id": "class",
+          "title": "英语大班",
+          "type": "paragraph",
+          "text": "【12.14 英语大班】"
+        },
+        {
+          "id": "today-learning",
+          "title": "今日学习",
+          "type": "paragraph",
+          "text": "讲评闯关2练习"
+        },
+        {
+          "id": "today-tasks",
+          "title": "今日任务",
+          "type": "checklist",
+          "hint": "点一下即可勾选。勾选结果保存在这台手机或电脑上，方便孩子和看护人对照完成。",
+          "items": [
+            {
+              "id": "preview-u6",
+              "text": "预习U6（课本P33-34）：请及时下载群内的视频，让孩子多跟读，多磨耳朵"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
