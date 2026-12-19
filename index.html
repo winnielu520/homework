@@ -14,8 +14,8 @@
     />
     <title>每日作业看板</title>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-    <script type="module" crossorigin src="./static/index-DeJKXJyi.js"></script>
-    <link rel="stylesheet" crossorigin href="./static/index-DH-e8hFO.css">
+    <script type="module" crossorigin src="./static/index-BaBRP72n.js"></script>
+    <link rel="stylesheet" crossorigin href="./static/index-BMooROAh.css">
   </head>
   <body>
     <div class="page-bg" aria-hidden="true"></div>
@@ -27,10 +27,24 @@
           <small>按日期查看 · 家人共用一份链接</small>
         </span>
       </a>
+      <button
+        id="calendar-toggle"
+        class="calendar-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="calendar-panel"
+      >日历</button>
     </header>
     <div id="search-slot"></div>
-    <div class="shell">
+    <div id="calendar-backdrop" class="calendar-backdrop" hidden></div>
+    <div id="calendar-panel" class="calendar-panel" hidden>
+      <div class="calendar-panel-bar">
+        <strong>日历</strong>
+        <button class="ghost-btn" type="button" id="calendar-close">关闭</button>
+      </div>
       <aside id="calendar" class="calendar" aria-label="按日历查找日期"></aside>
+    </div>
+    <div class="shell">
       <main id="app" class="app" tabindex="-1">
         <p class="loading">正在打开作业看板…</p>
       </main>
