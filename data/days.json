@@ -20,13 +20,11 @@
       "weekday": "周五",
       "title": "2026年12月18日（周五）",
       "file": "data/2026-12-18.json",
-      "badge": "示例",
-      "sample": true,
-      "summary": "示例数据，用来展示按科目查看多天作业。不是真实作业。",
+      "summary": "数学：完成周练、思维训练题、计算一面，并复习第五单元",
       "subjects": {
-        "chinese": "demo",
-        "math": "demo",
-        "english": "demo"
+        "chinese": "empty",
+        "math": "ready",
+        "english": "empty"
       }
     },
     {

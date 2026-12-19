@@ -2,49 +2,40 @@
   "date": "2026-12-18",
   "weekday": "周五",
   "title": "2026年12月18日（周五）",
-  "sample": true,
-  "sampleNote": "这一天是示例，用来展示按科目查看多天作业。下面的内容都不是真实作业。",
   "subjects": {
     "chinese": {
       "id": "chinese",
       "name": "语文",
-      "status": "demo",
-      "demo": true,
-      "demoLabel": "示例 · 不是真实语文作业",
-      "demoNote": "这是占位内容，方便查看「全部语文」时能看到不止一天。",
-      "sections": [
-        {
-          "id": "sample-chinese",
-          "title": "示例作业",
-          "type": "numbered",
-          "items": [
-            "示例：朗读课文并完成抄写",
-            "示例：整理课堂笔记"
-          ]
-        }
-      ]
+      "status": "empty",
+      "emptyTitle": "今日暂未录入语文作业",
+      "emptyText": "这一天还没有收到或整理语文通知。有新内容后，会按同样的方式补在这里。"
     },
     "math": {
       "id": "math",
       "name": "数学",
-      "status": "demo",
-      "demo": true,
-      "demoLabel": "示例 · 不是真实数学作业",
-      "demoNote": "这是占位内容。2026年12月19日的数学作业仍显示为暂未录入。",
+      "status": "ready",
       "sections": [
         {
-          "id": "sample-math",
-          "title": "示例作业",
+          "id": "math-tasks",
+          "title": "数学任务",
           "type": "checklist",
-          "hint": "示例勾选，仅用于演示。",
+          "hint": "点一下即可勾选。勾选结果保存在这台手机或电脑上，方便孩子和看护人对照完成。",
           "items": [
             {
-              "id": "sample-workbook",
-              "text": "示例：完成练习册第 12 页"
+              "id": "weekly-practice",
+              "text": "完成周练"
             },
             {
-              "id": "sample-review",
-              "text": "示例：口算 20 题"
+              "id": "thinking-drill",
+              "text": "完成思维训练题"
+            },
+            {
+              "id": "calculation-page",
+              "text": "计算一面"
+            },
+            {
+              "id": "review-unit-5",
+              "text": "复习第五单元，下周会闯关"
             }
           ]
         }
@@ -53,52 +44,9 @@
     "english": {
       "id": "english",
       "name": "英语",
-      "status": "demo",
-      "demo": true,
-      "demoLabel": "示例样式 · 音视频播放效果预览",
-      "demoNote": "这一天的英语内容也是示例，不是真实英语作业。音频、视频和附件都可以在页面里直接播放或下载。",
-      "sections": [
-        {
-          "id": "sample-audio",
-          "title": "示例听力音频",
-          "type": "audio",
-          "items": [
-            {
-              "id": "sample-chime",
-              "title": "示例提示音（可直接播放）",
-              "description": "与 12月19日 的英语演示使用同一种页面内播放方式。",
-              "src": "assets/demo/english-chime.wav"
-            }
-          ]
-        },
-        {
-          "id": "sample-video",
-          "title": "示例讲解视频",
-          "type": "video",
-          "items": [
-            {
-              "id": "sample-clip",
-              "title": "示例短视频（可直接播放）",
-              "description": "视频会在页面里直接播放。",
-              "src": "assets/demo/english-clip.mp4"
-            }
-          ]
-        },
-        {
-          "id": "sample-files",
-          "title": "示例附件",
-          "type": "files",
-          "items": [
-            {
-              "id": "sample-handout",
-              "name": "示例讲义.txt",
-              "description": "可以打开查看，也可以下载到手机。",
-              "src": "assets/demo/sample-handout.txt",
-              "kind": "文本"
-            }
-          ]
-        }
-      ]
+      "status": "empty",
+      "emptyTitle": "今日暂未录入英语作业",
+      "emptyText": "这一天还没有收到或整理英语通知。有新内容后，会按同样的方式补在这里。"
     }
   }
 }
