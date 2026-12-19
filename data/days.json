@@ -1,0 +1,33 @@
+{
+  "siteTitle": "每日作业看板",
+  "siteSubtitle": "把老师当天的通知整理成一份链接，方便家人一起查看。",
+  "days": [
+    {
+      "date": "2026-12-19",
+      "weekday": "周六",
+      "title": "2026年12月19日（周六）",
+      "file": "data/2026-12-19.json",
+      "badge": "周末作业",
+      "summary": "语文：园地七、周练14、写话《猫和老鼠》、预习《称赞》",
+      "subjects": {
+        "chinese": "ready",
+        "math": "empty",
+        "english": "demo"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "周五",
+      "title": "2026年12月18日（周五）",
+      "file": "data/2026-12-18.json",
+      "badge": "示例",
+      "sample": true,
+      "summary": "示例数据，用来展示按科目查看多天作业。不是真实作业。",
+      "subjects": {
+        "chinese": "demo",
+        "math": "demo",
+        "english": "demo"
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "date": "YYYY-MM-DD",
+  "weekday": "周X",
+  "title": "YYYY年M月D日（周X）",
+  "subjects": {
+    "chinese": {
+      "id": "chinese",
+      "name": "语文",
+      "status": "ready",
+      "sourceNote": "内容根据当天老师通知整理。",
+      "sections": [
+        {
+          "id": "today",
+          "title": "今日学习内容",
+          "type": "numbered",
+          "items": ["在这里填写第一条"]
+        },
+        {
+          "id": "homework",
+          "title": "今日作业",
+          "type": "checklist",
+          "hint": "点一下即可勾选。",
+          "items": [
+            { "id": "item-1", "text": "在这里填写作业" }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/YYYY-MM-DD/chinese-notice.jpg",
+          "alt": "当天语文作业原图",
+          "caption": "查看原图"
+        }
+      ],
+      "audio": [],
+      "video": [],
+      "files": []
+    },
+    "math": {
+      "id": "math",
+      "name": "数学",
+      "status": "empty",
+      "emptyTitle": "今日暂未录入数学作业",
+      "emptyText": "这一天还没有收到或整理数学通知。"
+    },
+    "english": {
+      "id": "english",
+      "name": "英语",
+      "status": "empty",
+      "emptyTitle": "今日暂未录入英语作业",
+      "emptyText": "这一天还没有收到或整理英语通知。"
+    }
+  }
+}

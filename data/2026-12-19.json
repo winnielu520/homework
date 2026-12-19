@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-19",
+  "weekday": "周六",
+  "title": "2026年12月19日（周六）",
+  "subjects": {
+    "chinese": {
+      "id": "chinese",
+      "name": "语文",
+      "status": "ready",
+      "sourceNote": "内容根据当天老师通知原图整理，可点开原图核对。",
+      "sections": [
+        {
+          "id": "today",
+          "title": "今日学习内容",
+          "type": "numbered",
+          "items": [
+            "完成语文园地学习",
+            "进行看图写话《猫和老鼠》的指导"
+          ]
+        },
+        {
+          "id": "feedback",
+          "title": "今日反馈",
+          "type": "feedback",
+          "text": "今天进行第七单元词语听写和《夜宿山寺》古诗默写，表扬全对的同学：2. 4. 6. 8. 9. 10. 11. 16. 18. 19. 20. 21. 23. 27. 28. 30. 31. 38. 39. 41. 43. 47. 48. 49. 50. 52，真棒！请有错的同学及时查看订正，提醒以下同学加强复习：7. 26. 44.",
+          "praise": ["2", "4", "6", "8", "9", "10", "11", "16", "18", "19", "20", "21", "23", "27", "28", "30", "31", "38", "39", "41", "43", "47", "48", "49", "50", "52"],
+          "review": ["7", "26", "44"]
+        },
+        {
+          "id": "weekend",
+          "title": "周末任务",
+          "type": "checklist",
+          "hint": "点一下即可勾选。勾选结果保存在这台手机或电脑上，方便孩子和看护人对照完成。",
+          "items": [
+            {
+              "id": "workbook-7",
+              "text": "完成园地七校本（提醒有三页）"
+            },
+            {
+              "id": "weekly-14",
+              "text": "完成周练 14（周练上的写话不用写）"
+            },
+            {
+              "id": "writing-cat-mouse",
+              "text": "完成写话《猫和老鼠》，写在老师分发的活页作文纸上，限时 50 分钟左右完成"
+            },
+            {
+              "id": "preview-21",
+              "text": "预习 21 课《称赞》"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/2026-12-19/chinese-notice.jpg",
+          "alt": "2026年12月19日语文作业老师通知原图",
+          "caption": "查看原图"
+        }
+      ]
+    },
+    "math": {
+      "id": "math",
+      "name": "数学",
+      "status": "empty",
+      "emptyTitle": "今日暂未录入数学作业",
+      "emptyText": "这一天还没有收到或整理数学通知。有新内容后，会按同样的方式补在这里。"
+    },
+    "english": {
+      "id": "english",
+      "name": "英语",
+      "status": "demo",
+      "demo": true,
+      "demoLabel": "示例样式 · 音视频播放效果预览",
+      "demoNote": "下面是以后英语作业可能出现的样子：听力音频、讲解视频，以及解压后的附件。这些都是演示数据，不是 2026年12月19日 的真实英语作业。",
+      "sections": [
+        {
+          "id": "demo-audio",
+          "title": "示例听力音频",
+          "type": "audio",
+          "items": [
+            {
+              "id": "demo-chime",
+              "title": "示例提示音（可直接播放）",
+              "description": "点播放即可听到一段很短的提示音。以后换成老师发来的听力文件，播放方式相同。",
+              "src": "assets/demo/english-chime.wav"
+            }
+          ]
+        },
+        {
+          "id": "demo-video",
+          "title": "示例讲解视频",
+          "type": "video",
+          "items": [
+            {
+              "id": "demo-clip",
+              "title": "示例短视频（可直接播放）",
+              "description": "视频会在页面里直接播放，不必跳到其他应用。",
+              "src": "assets/demo/english-clip.mp4",
+              "posterNote": "演示视频"
+            }
+          ]
+        },
+        {
+          "id": "demo-files",
+          "title": "示例附件（解压后）",
+          "type": "files",
+          "items": [
+            {
+              "id": "demo-handout",
+              "name": "示例讲义.txt",
+              "description": "老师如果发来压缩包，解压后的文件可以像这样列出来，点开即可查看或下载。",
+              "src": "assets/demo/sample-handout.txt",
+              "kind": "文本"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
