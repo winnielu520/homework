@@ -161,6 +161,18 @@
       }
     },
     {
+      "date": "2026-11-30",
+      "weekday": "周一",
+      "title": "2026年11月30日（周一）",
+      "file": "data/2026-11-30.json",
+      "summary": "语文：学习完《刘胡兰》，继续完成17课写字练习和校本，阅读课外故事三则",
+      "subjects": {
+        "chinese": "ready",
+        "math": "empty",
+        "english": "empty"
+      }
+    },
+    {
       "date": "english-materials",
       "title": "英语资料（未分日期）",
       "file": "data/english-materials.json",
