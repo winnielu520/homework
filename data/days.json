@@ -3,6 +3,18 @@
   "siteSubtitle": "把老师当天的通知整理成一份链接，方便家人一起查看。",
   "days": [
     {
+      "date": "2026-12-21",
+      "weekday": "周一",
+      "title": "2026年12月21日（周一）",
+      "file": "data/2026-12-21.json",
+      "summary": "数学：完成校本 P47、完成课本 P84、完成计算一面",
+      "subjects": {
+        "chinese": "empty",
+        "math": "ready",
+        "english": "empty"
+      }
+    },
+    {
       "date": "2026-12-19",
       "weekday": "周六",
       "title": "2026年12月19日（周六）",
