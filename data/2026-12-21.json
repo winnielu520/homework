@@ -80,9 +80,68 @@
     "english": {
       "id": "english",
       "name": "英语",
-      "status": "empty",
-      "emptyTitle": "今日暂未录入英语作业",
-      "emptyText": "这一天还没有收到或整理英语通知。有新内容后，会按同样的方式补在这里。"
+      "status": "ready",
+      "sourceNote": "内容根据英语大班老师通知原图整理，可点开原图核对。",
+      "sections": [
+        {
+          "id": "class",
+          "title": "英语大班",
+          "type": "paragraph",
+          "text": "英语大班反馈"
+        },
+        {
+          "id": "today-learning",
+          "title": "今日学习",
+          "type": "paragraph",
+          "text": "单词： card 贺卡"
+        },
+        {
+          "id": "festivals",
+          "title": "节日名称",
+          "type": "numbered",
+          "items": [
+            "Dragon Boat Festival 端午节　　Children's Day 儿童节",
+            "Mid-Autumn Festival 中秋节　　Christmas 圣诞节"
+          ]
+        },
+        {
+          "id": "sentences",
+          "title": "句子",
+          "type": "numbered",
+          "items": [
+            "Look at my card. It's for Children's Day. 看我的贺卡。是关于儿童节的。",
+            "My card is for Mid-Autumn Festival. 我的贺卡是关于中秋节的。"
+          ]
+        },
+        {
+          "id": "phonics",
+          "title": "语音感知",
+          "type": "numbered",
+          "items": [
+            "Kk  K is for...： kite 风筝、cake 蛋糕、kick 踢、basketball 篮球",
+            "Ll  L is for...：lion 狮子、like 喜欢、leg 腿、lunch 午餐"
+          ]
+        },
+        {
+          "id": "today-tasks",
+          "title": "今日任务",
+          "type": "checklist",
+          "hint": "点一下即可勾选。勾选结果保存在这台手机或电脑上，方便孩子和看护人对照完成。",
+          "items": [
+            {
+              "id": "workbook-p24-25",
+              "text": "完成校本 P24/25 课后聊天室"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/2026-12-21/english-notice.jpg",
+          "alt": "2026年12月21日英语大班反馈原图",
+          "caption": "查看原图"
+        }
+      ]
     }
   }
 }
