@@ -7,9 +7,9 @@
       "weekday": "周一",
       "title": "2026年12月21日（周一）",
       "file": "data/2026-12-21.json",
-      "summary": "数学：完成校本 P47、完成课本 P84、完成计算一面",
+      "summary": "语文：《称赞》第一课时、讲评校本，完成写字练习并复习第七单元。数学：完成校本 P47、完成课本 P84、完成计算一面",
       "subjects": {
-        "chinese": "empty",
+        "chinese": "ready",
         "math": "ready",
         "english": "empty"
       }
