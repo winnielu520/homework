@@ -254,6 +254,62 @@
           "title": "到校要交",
           "type": "paragraph",
           "text": "明天 上午 到校要交：\n请小朋友在明天上午第2节下课前，主动交给负责的小朋友\n单号班交给：林思妤，谢简简\n双号班交给：吴昊阳"
+        },
+        {
+          "id": "audio",
+          "title": "听力音频",
+          "type": "audio",
+          "items": [
+            {
+              "id": "p24-listening",
+              "title": "P24听力训练营.mp3",
+              "description": "原文件名：P24听力训练营.mp3。可直接在页面里播放。",
+              "src": "assets/2026-12-22/P24听力训练营.mp3"
+            },
+            {
+              "id": "p25-listening",
+              "title": "P25 听力训练营.mp3",
+              "description": "原文件名：P25 听力训练营.mp3。可直接在页面里播放。",
+              "src": "assets/2026-12-22/P25 听力训练营.mp3"
+            },
+            {
+              "id": "workbook-p23-listening",
+              "title": "校本P23听力训练营.mp3",
+              "description": "原文件名：校本P23听力训练营.mp3。可直接在页面里播放。",
+              "src": "assets/2026-12-22/校本P23听力训练营.mp3"
+            },
+            {
+              "id": "workbook-p23-replay-p34",
+              "title": "校本P23回放小剧场，书Unit 6 P34课文.mp3",
+              "description": "原文件名：校本P23回放小剧场，书Unit 6 P34课文.mp3。可直接在页面里播放。",
+              "src": "assets/2026-12-22/校本P23回放小剧场，书Unit 6 P34课文.mp3"
+            }
+          ]
+        },
+        {
+          "id": "video",
+          "title": "视频",
+          "type": "video",
+          "items": [
+            {
+              "id": "u6-lets-read",
+              "title": "Unit 6 Let's read!.mp4",
+              "description": "原文件名：Unit 6 Let's read!.mp4。视频会在页面里直接播放。",
+              "src": "assets/2026-12-22/Unit 6 Let's read!.mp4"
+            },
+            {
+              "id": "u6-lets-sing",
+              "title": "Unit 6 Let's sing!.mp4",
+              "description": "原文件名：Unit 6 Let's sing!.mp4。视频会在页面里直接播放。",
+              "src": "assets/2026-12-22/Unit 6 Let's sing!.mp4"
+            },
+            {
+              "id": "workbook-p25-explore",
+              "title": "校本P25回放小剧场Unit6 Let's explore!.mp4",
+              "description": "原文件名：校本P25回放小剧场Unit6 Let's explore!.mp4。视频会在页面里直接播放。",
+              "src": "assets/2026-12-22/校本P25回放小剧场Unit6 Let's explore!.mp4"
+            }
+          ]
         }
       ]
     }
