@@ -41,9 +41,104 @@
     "english": {
       "id": "english",
       "name": "英语",
-      "status": "empty",
-      "emptyTitle": "今日暂未录入英语作业",
-      "emptyText": "这一天还没有收到或整理英语通知。有新内容后，会按同样的方式补在这里。"
+      "status": "ready",
+      "sourceNote": "内容根据英语大班老师通知原图整理，可点开原图核对。",
+      "sections": [
+        {
+          "id": "class-feedback",
+          "title": "🔔英语大班反馈",
+          "plainTitle": true,
+          "type": "notice",
+          "text": "英语大班反馈 【今日学习】 复习句子: 1.Look at my card.It's for Children's Day. 看我的贺卡，是关于儿童节的。 2.My card is for Mid-Autumn Festival.我的贺卡是关于中秋节的。 3.语音感知 Kk: K is for...:kite 风筝、cake 蛋糕、kick 踢、basketball 篮球 Ll :L is for...:lion 狮子、like 喜欢、leg 腿、lunch 午餐 4.字母书写: K：竖线要直，从第一格顶线开始，一直写到第三格线上。右边的两个斜杠要写直，上短下长，交点在第二条线的位置。 K：注意收笔处是一个圆滑的钩，不要写成尖角。 L：大写 L 也占上面两格。它由一条垂直的竖线和一条水平的底线组成，注意竖线要直，底线要平。 l：它是一条简单的竖线，但关键在于收笔处要有一个向右上方挑起的、小小的圆钩。",
+          "blocks": [
+            {
+              "type": "heading",
+              "text": "【今日学习】"
+            },
+            {
+              "type": "line",
+              "text": "复习句子:"
+            },
+            {
+              "type": "line",
+              "text": "1.Look at my card.It's for Children's Day. 看我的贺卡，是关于儿童节的。"
+            },
+            {
+              "type": "line",
+              "text": "2.My card is for Mid-Autumn Festival.我的贺卡是关于中秋节的。"
+            },
+            {
+              "type": "line",
+              "text": "3.语音感知"
+            },
+            {
+              "type": "line",
+              "text": "Kk: K is for...:kite 风筝、cake 蛋糕、kick 踢、basketball 篮球"
+            },
+            {
+              "type": "line",
+              "text": "Ll :L is for...:lion 狮子、like 喜欢、leg 腿、lunch 午餐"
+            },
+            {
+              "type": "line",
+              "text": "4.字母书写:"
+            },
+            {
+              "type": "images",
+              "images": [
+                {
+                  "src": "assets/2026-12-24/handwriting-kk.png",
+                  "alt": "字母 Kk 四线格书写示范"
+                },
+                {
+                  "src": "assets/2026-12-24/handwriting-ll.png",
+                  "alt": "字母 Ll 四线格书写示范"
+                }
+              ]
+            },
+            {
+              "type": "line",
+              "text": "K：竖线要直，从第一格顶线开始，一直写到第三格线上。右边的两个斜杠要写直，上短下长，交点在第二条线的位置。"
+            },
+            {
+              "type": "line",
+              "text": "K：注意收笔处是一个圆滑的钩，不要写成尖角。"
+            },
+            {
+              "type": "line",
+              "text": "L：大写 L 也占上面两格。它由一条垂直的竖线和一条水平的底线组成，注意竖线要直，底线要平。"
+            },
+            {
+              "type": "line",
+              "text": "l：它是一条简单的竖线，但关键在于收笔处要有一个向右上方挑起的、小小的圆钩。"
+            }
+          ]
+        },
+        {
+          "id": "today-tasks",
+          "title": "今日任务",
+          "type": "checklist",
+          "hint": "点一下即可勾选。勾选结果保存在这台手机或电脑上，方便孩子和看护人对照完成。",
+          "items": [
+            {
+              "id": "read-u6",
+              "text": "跟读 U6 主课文"
+            },
+            {
+              "id": "write-kk-ll",
+              "text": "选做：英语簿上书写练习 K k 4 行， L l 4 行",
+              "highlight": "选做"
+            }
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "assets/2026-12-24/english-notice.jpg",
+          "alt": "2026年12月24日英语大班反馈原图",
+          "caption": "查看原图"
+        }
+      ]
     }
   }
 }
