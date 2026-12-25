@@ -3,6 +3,18 @@
   "siteSubtitle": "把老师当天的通知整理成一份链接，方便家人一起查看。",
   "days": [
     {
+      "date": "2026-12-25",
+      "weekday": "周五",
+      "title": "2026年12月25日（周五）",
+      "file": "data/2026-12-25.json",
+      "summary": "语文：第七单元闯关，学习《纸船和风筝》第二课时，周末完成周练 15、校本 22 课、看图写话，预习 23 课",
+      "subjects": {
+        "chinese": "ready",
+        "math": "empty",
+        "english": "empty"
+      }
+    },
+    {
       "date": "2026-12-24",
       "weekday": "周四",
       "title": "2026年12月24日（周四）",
