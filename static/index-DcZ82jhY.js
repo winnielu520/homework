@@ -180,8 +180,8 @@
             <p class="media-desc">${o(a.kind||"文件")}</p>
           </div>
           <div class="file-actions">
-            <a href="${o(v(a.src))}" target="_blank" rel="noopener">打开</a>
-            <a href="${o(v(a.src))}" download="${o(a.name||"attachment")}">下载</a>
+            <a class="file-open" href="${o(v(a.src))}" target="_blank" rel="noopener">打开查看</a>
+            <a href="${o(v(a.src))}" download="${o(a.downloadName||a.name||"attachment")}">下载</a>
           </div>
         </div>
       `).join("")}function nt(t){return t!=null&&t.length?`
