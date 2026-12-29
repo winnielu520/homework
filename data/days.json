@@ -3,6 +3,18 @@
   "siteSubtitle": "把老师当天的通知整理成一份链接，方便家人一起查看。",
   "days": [
     {
+      "date": "2026-12-29",
+      "weekday": "周二",
+      "title": "2026年12月29日（周二）",
+      "file": "data/2026-12-29.json",
+      "summary": "数学：完成专项练习、订正思维训练题、复习第一、二单元的知识点",
+      "subjects": {
+        "chinese": "empty",
+        "math": "ready",
+        "english": "empty"
+      }
+    },
+    {
       "date": "2026-12-28",
       "weekday": "周一",
       "title": "2026年12月28日（周一）",
