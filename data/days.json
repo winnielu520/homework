@@ -3,6 +3,18 @@
   "siteSubtitle": "把老师当天的通知整理成一份链接，方便家人一起查看。",
   "days": [
     {
+      "date": "2026-12-30",
+      "weekday": "周三",
+      "title": "2026年12月30日（周三）",
+      "file": "data/2026-12-30.json",
+      "summary": "数学：完成提纲 2 的正面、订正提纲一+课本、计算专项完成 1/4（下周一交）",
+      "subjects": {
+        "chinese": "empty",
+        "math": "ready",
+        "english": "empty"
+      }
+    },
+    {
       "date": "2026-12-29",
       "weekday": "周二",
       "title": "2026年12月29日（周二）",
