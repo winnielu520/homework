@@ -58,9 +58,42 @@
     "english": {
       "id": "english",
       "name": "英语",
-      "status": "empty",
-      "emptyTitle": "今日暂未录入英语作业",
-      "emptyText": "这一天还没有收到或整理英语通知。有新内容后，会按同样的方式补在这里。"
+      "status": "ready",
+      "sourceNote": "内容根据当天英语大班老师通知整理。",
+      "sections": [
+        {
+          "id": "today-learning",
+          "title": "今日学习",
+          "type": "paragraph",
+          "text": "复习U4"
+        },
+        {
+          "id": "learning-tasks",
+          "title": "学习任务",
+          "type": "checklist",
+          "hint": "点一下即可勾选。勾选结果保存在这台手机或电脑上，方便孩子和看护人对照完成。",
+          "items": [
+            {
+              "id": "review-u5-u6",
+              "text": "复习U5-U6，跟读课文，复习校本听力等；"
+            },
+            {
+              "id": "spell-u5-u6",
+              "text": "拼读U5-U6单词，如：apple: a-p-p-l-e；"
+            },
+            {
+              "id": "optional-fltrp",
+              "text": "选做：自愿完成外研U学任务；",
+              "highlight": "选做"
+            },
+            {
+              "id": "optional-letters",
+              "text": "选做：自愿完成Aa-Ll 字母书写，各1行（每行8个字母）。",
+              "highlight": "选做"
+            }
+          ]
+        }
+      ]
     }
   }
 }
