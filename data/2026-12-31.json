@@ -92,6 +92,20 @@
               "highlight": "选做"
             }
           ]
+        },
+        {
+          "id": "review-notes",
+          "title": "复习笔记",
+          "type": "files",
+          "items": [
+            {
+              "name": "Unit 4复习笔记（共 4 页）",
+              "description": "可直接打开查看，也可以下载保存。",
+              "kind": "PDF",
+              "src": "assets/2026-12-31/english-u4-review-notes.pdf",
+              "downloadName": "Unit 4复习笔记.pdf"
+            }
+          ]
         }
       ]
     }
